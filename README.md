@@ -1,4 +1,5 @@
 # 🎓 EWU-Toolkit
+## Are you a developer? Contributions are welcomed!
 
 <p align="center">
   <img src="icons/readme_cover.jpg" alt="EWU-Toolkit Cover Banner" width="100%">
